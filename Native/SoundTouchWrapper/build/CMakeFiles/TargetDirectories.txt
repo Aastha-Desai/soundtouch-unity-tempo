@@ -1,0 +1,3 @@
+/Users/aasthadesai/Modular-Music/Code/Autism-Radio/SoundTouch/Native/SoundTouchWrapper/build/CMakeFiles/SoundTouchUnity.dir
+/Users/aasthadesai/Modular-Music/Code/Autism-Radio/SoundTouch/Native/SoundTouchWrapper/build/CMakeFiles/edit_cache.dir
+/Users/aasthadesai/Modular-Music/Code/Autism-Radio/SoundTouch/Native/SoundTouchWrapper/build/CMakeFiles/rebuild_cache.dir
